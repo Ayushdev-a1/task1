@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+openai
+faiss-cpu
+numpy
+python-dotenv
+faster-whisper
+sentence-transformers
+scikit-learn
+
+python-multipart
+websockets
+wsproto
